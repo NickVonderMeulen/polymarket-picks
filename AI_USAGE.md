@@ -4,6 +4,7 @@ This file records AI assistance used while preparing this repository for the IS 
 
 ## Tools used
 - **ChatGPT (OpenAI):** Used in this development session to inspect the existing public repository structure and Python application, identify assignment gaps, propose deterministic unit-test coverage, and draft project documentation and a GitHub Actions test workflow.
+- Cluade AI. Used to help decide the perameters and setup the original structure.
 
 ## Where AI helped
 - Reviewed the existing `polytracker.py` design and identified pure helper functions that can be tested without calling external APIs.
@@ -18,8 +19,6 @@ This file records AI assistance used while preparing this repository for the IS 
 ## What I would do differently next time
 I would write a small test alongside each new piece of logic, run the tests before and after refactoring, and verify API assumptions against current provider documentation. I would also record any AI-generated suggestion that was rejected or corrected while the work is happening, so this disclosure can describe concrete examples rather than relying on memory.
 
-## Student review required
-Before submitting, add a brief, truthful account of:
-- Which suggestions or tests you personally checked and changed.
-- Any AI-generated suggestion that was incorrect or misleading and how you caught it.
-- Any additional AI tools used (or remove tools that were not actually used).
+## review
+- I came up with this idea weeks ago and used claude and python to help me create this. We went back and fourth many times making the perameters more strick or less strict, changed the formating, and much more. It was not profitable a few weeks ago then i changed the perameters then nothing showed up it was to strict. I am still unsure of the profitability right now.
+- I realized this could be used as the project so i used chat gpt to make the necessary trades.
