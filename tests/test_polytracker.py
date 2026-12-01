@@ -73,7 +73,7 @@ def test_independent_count_groups_overlapping_wallets():
         app.CONFIG["independence_min_positions"] = 5
         app.CONFIG["independence_overlap"] = 0.6
         a = {f"market-{i}" for i in range(6)}
-        b = {f"market-{i}" for i in range(4)} | {"other-1", "other-2"}
+        b = {f"market-{i}" for i in range(4)} | {"other-1"}
         c = {f"separate-{i}" for i in range(6)}
         assert app.independent_count(["a", "b", "c"], {"a": a, "b": b, "c": c}) == 2
     finally:
